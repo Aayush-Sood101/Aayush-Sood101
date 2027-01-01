@@ -5,10 +5,6 @@
 </picture>
 
 <p align="center">
-  Software engineer · B.Tech CSE (Data Science) at <b>VIT Vellore</b>, class of 2027 · previously a Technology Development Program intern at <b>Optum</b>
-</p>
-
-<p align="center">
   <a href="https://aayushsood.framer.website/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0055FF?style=for-the-badge&logo=framer&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/aayush-sood-493257267/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTQuOTggMy41QzQuOTggNC44OCAzLjg3IDYgMi41IDZTMCA0Ljg4IDAgMy41IDEuMTIgMSAyLjUgMSA0Ljk4IDIuMTIgNC45OCAzLjV6TS4yIDhoNC42djE0SC4yVjh6bTcuNSAwaDQuNHYxLjloLjA2Yy42MS0xLjE2IDIuMTEtMi4zOCA0LjM0LTIuMzggNC42NCAwIDUuNSAzLjA1IDUuNSA3LjAyVjIyaC00LjZ2LTYuNmMwLTEuNTctLjAzLTMuNi0yLjItMy42LTIuMiAwLTIuNTMgMS43Mi0yLjUzIDMuNDlWMjJINy43Vjh6Ii8+PC9zdmc+"></a>
   <a href="mailto:aayushsoodhp@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
@@ -18,7 +14,7 @@
   <a href="https://codolio.com/profile/aayushsood"><img alt="Codolio" src="https://img.shields.io/badge/Codolio-111827?style=for-the-badge"></a>
 </p>
 
-I build full-stack products where a plain-English sentence is the input. At Optum I helped rebuild a healthcare master-data console from the ground up. On my own time I built [LaymanDB](https://layman-db.vercel.app/), which turns a description of an app into an ER diagram, and [BeforeYouSign](https://before-you-sign-ecru.vercel.app/home), which checks a crypto project's whitepaper against its Solidity code and scores wallet risk.
+I'm a CSE (Data Science) student at VIT Vellore. I interned at Optum, and I build AI products like [LaymanDB](https://layman-db.vercel.app/) and [BeforeYouSign](https://before-you-sign-ecru.vercel.app/home).
 
 <table align="center">
   <tr>
@@ -48,10 +44,9 @@ I build full-stack products where a plain-English sentence is the input. At Optu
 
 **Technology Development Program intern** · Bangalore, KA · June – August 2026 · [verification](https://drive.google.com/file/d/1lfSti_XgHhnx0nrYfyqn0MOsx44PWq9u/view?usp=sharing)
 
-- I owned the core infrastructure of **EiMP**, a ground-up rebuild of a healthcare master-data management console that replaced a 9-year-old UI with 85+ open backlogs. That covers the API/HTTP client, the Redux store and the FHIR data-transformation layer.
-- I built sign-in and role-based access on **AWS Cognito** brokering **Azure AD SSO**, with access scoped per environment and per role, and sessions kept in sync across browser tabs.
-- I shipped **AI Natural Search** and **Smart Assist**. An LLM reads a free-text description, fills in the incident form, and suggests record corrections that a person must approve. Data stewards save an estimated 1,200+ hours a month.
-- I integrated the core record APIs (search, edit, delete, client and org selection) and built the record-edit screen and a version-history view for auditing how a record changed.
+- Owned the core of **EiMP**, a ground-up rebuild of a healthcare master-data console: the API client, the Redux store and the FHIR data layer.
+- Built sign-in and role-based access with **AWS Cognito** and **Azure AD SSO**.
+- Shipped **AI Natural Search** and **Smart Assist**, which fill in forms from free text and suggest record fixes, saving an estimated 1,200+ hours a month.
 
 ## Problem solving
 
@@ -61,52 +56,64 @@ I build full-stack products where a plain-English sentence is the input. At Optu
   <img alt="Scoreboard with my live GitHub, LeetCode, CodeChef and Codeforces numbers" src="https://raw.githubusercontent.com/Aayush-Sood101/Aayush-Sood101/output/scoreboard-light.svg" width="100%">
 </picture>
 
-<sub>Drawn by <a href="scripts/lib/scoreboard.mjs">this repo's own script</a> from the platforms' APIs, so it never shows a broken third-party widget. I practise mostly in C++, Java and C, and have taken part in 25+ contests across CodeChef and Codeforces.</sub>
-
 ## Things I've built
 
 <table>
   <tr>
-    <th align="left" width="24%">Project</th>
+    <th align="left" width="26%">Project</th>
     <th align="left">What it does</th>
-    <th align="left" width="26%">Built with</th>
+    <th align="left" width="28%">Built with</th>
   </tr>
   <tr>
     <td><b><a href="https://github.com/Aayush-Sood101/LaymanDB">LaymanDB</a></b><br><sub>Sep 2025 · <a href="https://layman-db.vercel.app/">live</a> · <a href="https://github.com/Aayush-Sood101/LaymanDB">code</a></sub></td>
-    <td>Turns a plain-English description into an ER diagram through a two-step OpenAI refinement pipeline, then exports SQL in 4 dialects, Mermaid, PNG/SVG and Markdown docs. 50+ users have generated 500+ diagrams.</td>
-    <td><sub>Next.js · ReactFlow · Express · Socket.io · Mermaid · OpenAI · Gemini · Clerk · Razorpay</sub></td>
+    <td>Turns a plain-English description into an ER diagram and SQL in 4 dialects. 50+ users have made 500+ diagrams.</td>
+    <td><sub>Next.js · ReactFlow · Express · OpenAI · Mermaid</sub></td>
   </tr>
   <tr>
     <td><b><a href="https://before-you-sign-ecru.vercel.app/home">BeforeYouSign</a></b><br><sub>Feb 2026 · <a href="https://before-you-sign-ecru.vercel.app/home">live</a> · <a href="https://github.com/Aayush-Sood101/BeforeYouSign">code</a></sub></td>
-    <td>Cross-checks a project's PDF whitepaper against its Solidity source and flags 20+ vulnerability patterns. A 5-signal wallet risk engine adds scam lookup, transaction-graph analysis and drain simulation, ending in a SAFE / CAUTION / DANGEROUS verdict and a 0–10 trust score.</td>
-    <td><sub>Next.js · FastAPI · Express · Gemini 2.5 Flash · Alchemy · Etherscan</sub></td>
+    <td>Checks a crypto project's whitepaper against its Solidity code and gives a wallet a 0–10 trust score.</td>
+    <td><sub>Next.js · FastAPI · Gemini · Alchemy · Etherscan</sub></td>
   </tr>
   <tr>
     <td><b><a href="https://github.com/Aayush-Sood101/Video_Reception_Analyzer/tree/main">Tube-Senti</a></b><br><sub>Apr 2026 · <a href="https://github.com/Aayush-Sood101/Video_Reception_Analyzer/tree/main">code</a></sub></td>
-    <td>Scores the sentiment of a YouTube video's live comments. A fusion model joins Twitter-RoBERTa embeddings (768-dim) with emoji-lexicon and engagement signals in a 773-dim MLP, trained on 50,000+ labeled reviews. Results land in an embedded Power BI dashboard.</td>
-    <td><sub>PyTorch · Twitter-RoBERTa · R · Node.js · Next.js · Power BI · YouTube Data API v3</sub></td>
+    <td>Scores the sentiment of a YouTube video's live comments with a RoBERTa fusion model trained on 50,000+ reviews.</td>
+    <td><sub>PyTorch · RoBERTa · R · Node.js · Power BI</sub></td>
   </tr>
   <tr>
     <td><b><a href="https://github.com/Aayush-Sood101/Fake-News-Detection">Multi-Modal Fake News Detection</a></b><br><sub><a href="https://github.com/Aayush-Sood101/Fake-News-Detection">code</a></sub></td>
-    <td>Classifies a news post from its text and image together, using cross-attention between RoBERTa and ViT. 90.21% accuracy, F1 0.93, AUC-ROC 0.95.</td>
+    <td>Judges a news post from its text and image together. 90.21% accuracy, F1 0.93.</td>
     <td><sub>PyTorch · RoBERTa · ViT · FastAPI</sub></td>
+  </tr>
+</table>
+
+<details>
+<summary><b>More projects</b></summary>
+<br>
+
+<table>
+  <tr>
+    <th align="left" width="26%">Project</th>
+    <th align="left">What it does</th>
+    <th align="left" width="28%">Built with</th>
   </tr>
   <tr>
     <td><b><a href="https://github.com/Aayush-Sood101/PressLog">PressLog</a></b><br><sub>2025 · <a href="https://press-log.vercel.app/">live</a> · <a href="https://github.com/Aayush-Sood101/PressLog">code</a></sub></td>
-    <td>Tracks newspaper deliveries and automates monthly billing: 19 REST APIs, 7 frontend routes, role-based access with Clerk, and Excel bills generated automatically instead of by hand.</td>
-    <td><sub>Next.js · Express · PostgreSQL (Supabase) · Clerk · ExcelJS</sub></td>
+    <td>Tracks newspaper deliveries and generates the monthly bills as Excel files.</td>
+    <td><sub>Next.js · Express · Supabase · Clerk · ExcelJS</sub></td>
   </tr>
   <tr>
     <td><b><a href="https://github.com/Aayush-Sood101/MARC-PROCESSOR">MARC Records Processor</a></b><br><sub>May 2025 · <a href="https://marc-processor.onrender.com/">live</a> · <a href="https://github.com/Aayush-Sood101/MARC-PROCESSOR">code</a></sub></td>
-    <td>Parses bibliographic data and generates MARC <code>.mrk</code> files through a web interface.</td>
+    <td>Parses bibliographic records and generates MARC <code>.mrk</code> files from a web page.</td>
     <td><sub>Python · Flask</sub></td>
   </tr>
   <tr>
     <td><b><a href="https://github.com/Aayush-Sood101/Credloom">CredLoom</a></b><br><sub><a href="https://credloom.vercel.app/">live</a> · <a href="https://github.com/Aayush-Sood101/Credloom">code</a></sub></td>
-    <td>Produces real-time DeFi credit-risk scores from a wallet's on-chain transaction history and behavioral features.</td>
+    <td>Scores DeFi credit risk in real time from a wallet's on-chain history.</td>
     <td><sub>Python · ML · blockchain · REST APIs</sub></td>
   </tr>
 </table>
+
+</details>
 
 ## Tools I use
 
@@ -118,11 +125,7 @@ I build full-stack products where a plain-English sentence is the input. At Optu
   <tr><td><b>Workflow</b></td><td><img alt="Git, GitHub, GitHub Actions, VS Code" src="https://skillicons.dev/icons?i=git,github,githubactions,vscode" height="40"></td></tr>
 </table>
 
-<sub>Also: Socket.io, ReactFlow, Clerk, JWT, AWS Cognito, Azure AD, Hugging Face Transformers, OpenAI and Gemini APIs, Power BI, Render.</sub>
-
 ## My career as a `git log`
-
-<sub>Generated from <a href="profile/timeline.json"><code>profile/timeline.json</code></a>. Each hash is the SHA-1 of its commit message.</sub>
 
 <!-- CAREER:START -->
 ```text
@@ -149,9 +152,8 @@ $ git log --graph --oneline aayush
 ```
 <!-- CAREER:END -->
 
-## Me, as a FHIR R4 resource
-
-<sub>FHIR is the healthcare data standard I worked with at Optum. This is my profile as an R4 <code>Practitioner</code>, generated from <a href="profile/practitioner.json"><code>profile/practitioner.json</code></a> and checked against the official HL7 schema by CI on every push.</sub>
+<details>
+<summary><b>Me, as a FHIR R4 resource</b> (the healthcare data standard I used at Optum)</summary>
 
 <!-- FHIR:START -->
 ```json
@@ -198,6 +200,8 @@ $ git log --graph --oneline aayush
 }
 ```
 <!-- FHIR:END -->
+
+</details>
 
 ## Ask LaymanDB
 
@@ -267,7 +271,3 @@ erDiagram
 
 </details>
 <!-- GUESTBOOK:END -->
-
----
-
-<sub>This page is built by code in this repo. GitHub Actions redraws the banner and scoreboard every day from live data, CI regenerates the career log and FHIR block from <code>profile/*.json</code> and checks them on every push, and the guestbook runs on issues.</sub>
