@@ -53,3 +53,13 @@ test('every section marker appears exactly once and in order', () => {
   const ends = [...readme.matchAll(/<!-- ([A-Z]+):END -->/g)].map((m) => m[1]);
   assert.deepEqual([...ends].sort(), [...names].sort(), 'every END needs a START');
 });
+
+test('the sealed letter sits between the highlights and the experience, in both themes', () => {
+  const envelope = 'https://idwckeqabwfoebvkqorn.supabase.co/functions/v1/envelope';
+  const section = readme.indexOf('## A letter is waiting for you');
+  assert.ok(section > readme.indexOf('</details>'), 'after the certificates');
+  assert.ok(section < readme.indexOf('## Experience'), 'before the experience');
+  assert.ok(readme.includes(`${envelope}?theme=dark`));
+  assert.ok(readme.includes(`${envelope}?theme=light`));
+  assert.ok(readme.includes('href="https://the-sealed-letter.vercel.app"'));
+});

@@ -547,6 +547,20 @@
         "pytorch"
       ],
       "homepage": null
+    },
+    {
+      "name": "sealed-letter",
+      "description": "An anonymous letter swap: write to a stranger to open the letter waiting for you. Encrypted, read once, deleted after 30 days. Supabase, Deno, TypeScript.",
+      "source": "sealed-letter README (How it works, Privacy model) + supabase/functions/_shared/crypto.ts (AES-256-GCM) + supabase/migrations (30-day purge) + web/package.json",
+      "topics": [
+        "supabase",
+        "deno",
+        "typescript",
+        "vite",
+        "realtime",
+        "privacy"
+      ],
+      "homepage": "https://the-sealed-letter.vercel.app"
     }
   ]
 }

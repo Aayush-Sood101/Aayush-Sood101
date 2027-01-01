@@ -33,6 +33,13 @@ jobs:
           cache: npm
 
       - run: npm ci
+      - name: Keep the Sealed Letter's database awake
+        # Supabase pauses free projects after a week without requests. The envelope image reads
+        # public counts only. A failure here is a warning, never a failed build.
+        run: |
+          curl -fsS -o /dev/null --max-time 30 \
+            "https://idwckeqabwfoebvkqorn.supabase.co/functions/v1/envelope?theme=light" \
+            || echo "::warning::The Sealed Letter's envelope did not answer"
 
       - name: Fetch the previous stats.json (last-known values)
         run: |

@@ -40,6 +40,18 @@ I'm a CSE (Data Science) student at VIT Vellore. I interned at Optum, and I buil
 
 </details>
 
+## A letter is waiting for you
+
+<a href="https://the-sealed-letter.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://idwckeqabwfoebvkqorn.supabase.co/functions/v1/envelope?theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://idwckeqabwfoebvkqorn.supabase.co/functions/v1/envelope?theme=light">
+    <img alt="A sealed envelope showing which letter is waiting and how many have been passed on. Click to open the desk." src="https://idwckeqabwfoebvkqorn.supabase.co/functions/v1/envelope?theme=light" width="100%">
+  </picture>
+</a>
+
+The last person here left it for you. To open it, write one for someone you'll never meet. I don't know what it says, and [here's why](https://github.com/Aayush-Sood101/sealed-letter#privacy-model).
+
 ## Experience: Optum (UnitedHealth Group)
 
 **Technology Development Program intern** · Bangalore, KA · June – August 2026 · [verification](https://drive.google.com/file/d/1lfSti_XgHhnx0nrYfyqn0MOsx44PWq9u/view?usp=sharing)
