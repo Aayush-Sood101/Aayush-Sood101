@@ -206,7 +206,66 @@ Describe any app in a sentence and a GitHub Action in this repo replies with an 
 <a href="https://github.com/Aayush-Sood101/Aayush-Sood101/issues/new?template=laymandb.yml"><img alt="Ask LaymanDB: describe an app" src="https://img.shields.io/badge/Ask_LaymanDB-describe_an_app-2ea44f?style=for-the-badge"></a>
 
 <!-- GUESTBOOK:START -->
-<sub>No diagrams showcased yet. Be the first.</sub>
+<details open>
+<summary><b>@Aayush-Sood101</b> asked for 7 tables: User, Recipe, Ingredient, Step, Collection, CollectionRecipe, Rating · <a href="https://github.com/Aayush-Sood101/Aayush-Sood101/issues/1">#1</a></summary>
+
+```mermaid
+erDiagram
+  User ||--o{ Recipe : "posts"
+  Recipe ||--o{ Ingredient : "contains"
+  Recipe ||--o{ Step : "has"
+  User ||--o{ Collection : "organizes"
+  Collection ||--o{ CollectionRecipe : "includes"
+  Recipe ||--o{ CollectionRecipe : "is_saved_in"
+  User ||--o{ Rating : "rates"
+  Recipe ||--o{ Rating : "receives"
+  User {
+    int id PK
+    string username UK
+    string email UK
+    datetime created_at
+  }
+  Recipe {
+    int id PK
+    int user_id FK
+    string title
+    text description
+    datetime created_at
+  }
+  Ingredient {
+    int id PK
+    int recipe_id FK
+    string name
+    string amount
+  }
+  Step {
+    int id PK
+    int recipe_id FK
+    int step_number
+    text instruction
+  }
+  Collection {
+    int id PK
+    int user_id FK
+    string name
+    datetime created_at
+  }
+  CollectionRecipe {
+    int id PK
+    int collection_id FK
+    int recipe_id FK
+    datetime added_at
+  }
+  Rating {
+    int id PK
+    int user_id FK
+    int recipe_id FK
+    int score
+    text comment
+  }
+```
+
+</details>
 <!-- GUESTBOOK:END -->
 
 ---
