@@ -1,0 +1,57 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Cache the HL7 FHIR R4 JSON schema
+        uses: actions/cache@v6
+        with:
+          path: .cache
+          key: fhir-r4-schema-v1
+
+      - run: npm run fetch:fhir-schema
+
+      - name: Unit tests
+        run: npm test
+        env:
+          REQUIRE_FHIR_SCHEMA: "1"
+
+      - name: README is in sync with profile/*.json
+        run: npm run check:readme
+
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check links in the README
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress --max-retries 2 --accept 200,206,429 README.md
+          fail: true
+          token: ${{ secrets.GITHUB_TOKEN }}

@@ -1,0 +1,552 @@
+{
+  "$comment": "Reviewed drafts. null description = leave unchanged. Apply with: node scripts/repo-metadata.mjs --apply",
+  "repos": [
+    {
+      "name": "aayush-portfolio",
+      "description": "Personal portfolio site for Aayush Sood with projects, experience, education, achievements and coding profiles. Next.js, TypeScript, Tailwind CSS.",
+      "source": "app/layout.tsx metadata ('Portfolio of Aayush Sood') + components/ file list (projects, experience, education, achievements, coding-platforms sections) + package.json",
+      "topics": [
+        "portfolio",
+        "nextjs",
+        "react",
+        "typescript",
+        "tailwindcss"
+      ],
+      "homepage": "https://aayush-portfolio-ebon.vercel.app"
+    },
+    {
+      "name": "Aayush-Sood101",
+      "description": "Source for my GitHub profile: an animated contribution ridgeline, a self-hosted stats card, and my career as a git log and a FHIR resource.",
+      "source": "this repo's code (scripts/, profile/)",
+      "topics": [
+        "github-profile",
+        "github-actions",
+        "svg",
+        "fhir",
+        "nodejs"
+      ],
+      "homepage": "https://github.com/Aayush-Sood101"
+    },
+    {
+      "name": "Annoted-Notes",
+      "description": "Week-by-week PDF notes on data structures and algorithms, from arrays and recursion to graphs, plus a topic-wise list of key LeetCode problems.",
+      "source": "file list: Week 1-24 folders of topic-named PDFs (Array, Recursion, Linked List, Binary Tree, Graph Traversal, etc.) + Important Questions.txt (LeetCode problems grouped by topic)",
+      "topics": [
+        "dsa",
+        "data-structures",
+        "algorithms",
+        "leetcode"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "ASSESSMENT-1.github.io",
+      "description": "HTML assessment with four activities linked from an index page: a VTOP timetable, a solar system site, a profile page and a registration form.",
+      "source": "index.html navigation (Activity 1-4 links) + file list (VTOP TIME TABLE/, SOLAR SYSTEM/, PROFILE PAGE/, FORM CREATION/ with Ex 1 PDFs)",
+      "topics": [
+        "html"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "AWS-Tutorial",
+      "description": "Node.js practice script for AWS S3 with the AWS SDK v3: presigned upload and download URLs, plus listing and deleting objects.",
+      "source": "s3-tutorial/index.js + package.json (@aws-sdk/client-s3, @aws-sdk/s3-request-presigner, dotenv)",
+      "topics": [
+        "aws",
+        "aws-s3",
+        "nodejs",
+        "javascript"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "BeforeYouSign",
+      "description": "Blockchain security platform that checks PDF whitepapers against Solidity code with Gemini and scores wallet risk before you sign. Next.js, Express, FastAPI.",
+      "source": "resume + README §Overview/§Features/§System Architecture + smart-contract-agent/services/geminiAnalyzer.js (gemini-2.5-flash) + Walletwork/backend/main.py (FastAPI) + frontend/ and contract-code/ package.json",
+      "topics": [
+        "blockchain",
+        "solidity",
+        "ethereum",
+        "gemini-api",
+        "nextjs",
+        "fastapi"
+      ],
+      "homepage": "https://before-you-sign-ecru.vercel.app"
+    },
+    {
+      "name": "BlackBox",
+      "description": "Reconstructs a competitive programming problem and a C++ solution from a compiled .exe by running Gemini-generated tests in a Docker sandbox.",
+      "source": "README §Executive Summary/§3 System Architecture + backend/src/services/dockerService.ts and llmService.ts + backend/ and frontend/ package.json (dockerode, @google/generative-ai, express, next)",
+      "topics": [
+        "gemini-api",
+        "docker",
+        "nextjs",
+        "express",
+        "typescript",
+        "competitive-programming"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "CNS-LAB-Assignment",
+      "description": "Lab assignment: an online exam system with JWT login and role-based access for students and faculty. Express, MongoDB (Mongoose), bcrypt.",
+      "source": "RUN.md (title 'VITONLINE Examination System' + algorithm section) + file list (routes/student.js, routes/faculty.js, middleware/auth.js, models/Exam.js) + package.json",
+      "topics": [
+        "nodejs",
+        "express",
+        "mongodb",
+        "jwt",
+        "authentication",
+        "javascript"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "CODEFORCES",
+      "description": "C++ solutions to Codeforces problems, grouped into folders by problem rating from 800 to 1200.",
+      "source": "repo name + file list: 29 .cpp files named by problem title in 800+900/, 1000/ and 1200/ folders",
+      "topics": [
+        "codeforces",
+        "competitive-programming",
+        "cpp"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "Commit-Reviewer",
+      "description": "Python script that reviews GitHub commits with Gemini and posts each review as a commit comment, working in batches to stay within API quotas.",
+      "source": "README §Features + commit_reviewer.py (genai.GenerativeModel, repo.get_commits, commit.create_comment) + requirements.txt (google-generativeai, PyGithub)",
+      "topics": [
+        "python",
+        "gemini-api",
+        "github-api",
+        "code-review"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "Contests",
+      "description": "C++ solutions from CodeChef Starters and Codeforces Div. 3 and Div. 4 contests, one folder per contest.",
+      "source": "file list: CODECHEF/START-168C to START-197C and CODEFORCES/DIV-3, DIV-4 folders of numbered .cpp files",
+      "topics": [
+        "competitive-programming",
+        "codechef",
+        "codeforces",
+        "cpp"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "CP-31",
+      "description": "C++ solutions to competitive programming problems rated 800 and 900, one file per problem.",
+      "source": "file list: 43 .cpp files named by problem title in 800/ and 900/ folders",
+      "topics": [
+        "competitive-programming",
+        "cpp"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "Credloom",
+      "description": "DeFi lending platform that scores borrower credit risk from on-chain history with an ML model. Solidity, Next.js, Express, Supabase, FastAPI.",
+      "source": "resume + README §ML model sample (/predict returns ai_risk_score) + blockchain/contracts (LoanEscrow, LenderLiquidityPool, InsurancePool, ReputationRegistry) + frontend borrower/lender/insurer routes + backend/ package.json + blockchain-service/requirements.txt",
+      "topics": [
+        "defi",
+        "blockchain",
+        "solidity",
+        "machine-learning",
+        "nextjs",
+        "fastapi"
+      ],
+      "homepage": "https://credloom.vercel.app"
+    },
+    {
+      "name": "CSES-ProblemSet",
+      "description": "C++ solutions to CSES Problem Set tasks in Introductory Problems, Sorting and Searching, and Dynamic Programming.",
+      "source": "repo name + file list: .cpp files named after CSES tasks (Weird Algorithm, Apartments, Book Shop, etc.) in three section folders",
+      "topics": [
+        "cses",
+        "competitive-programming",
+        "dynamic-programming",
+        "cpp"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "Data-Analysis",
+      "description": "Jupyter notebooks practicing data analysis with pandas and NumPy on sample datasets, including Italy COVID-19 daily data and climate data.",
+      "source": "file list + notebook headings ('Analysing Tabular Data with Pandas', 'Numpy') and imports (pandas, numpy); data files italy-covid-daywise.csv, climate.txt",
+      "topics": [
+        "python",
+        "pandas",
+        "numpy",
+        "jupyter-notebook",
+        "data-analysis"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "DSA-CODING",
+      "description": "C++ implementations of data structures and algorithms by topic: arrays, linked lists, trees, graphs, DP, greedy, sorting, recursion and more.",
+      "source": "README §Introduction + root folder list (Array/, Linked List/, Binary Tree/, Graphs/, Dynamic Programming/, Greedy/, sorting/, Recursion/, etc.)",
+      "topics": [
+        "dsa",
+        "data-structures",
+        "algorithms",
+        "cpp"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "Excel-Formatter",
+      "description": "Flask web app that removes consecutive duplicate rows from uploaded Excel files, matching on the Author and Title columns. pandas, openpyxl.",
+      "source": "README intro + §Technical Details + requirements.txt (Flask, pandas, openpyxl, gunicorn)",
+      "topics": [
+        "flask",
+        "python",
+        "pandas",
+        "excel",
+        "openpyxl"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "Fake-News-Detection",
+      "description": "Classifies news as real or fake from article text and an optional image, fusing RoBERTa and ViT features in PyTorch. Next.js, Express, FastAPI.",
+      "source": "README §Project Overview/§System Architecture + ml/train/model.py (RobertaModel, ViTModel, cross-attention) + ml/inference/app.py (FastAPI) + frontend/ and backend/ package.json + ml/requirements.txt",
+      "topics": [
+        "fake-news-detection",
+        "pytorch",
+        "machine-learning",
+        "nextjs",
+        "fastapi",
+        "express"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "FRONTEND",
+      "description": "Frontend practice projects: a dog-breed guessing game using the Dog CEO API, a quiz page, and a React + Vite pizza menu.",
+      "source": "file list + Doggo Quiz/index.html, QUIZ PROJECT/index.html (title 'Quiz.js'), Padre-Ginos/src/App.jsx + Padre-Ginos/package.json (react, vite)",
+      "topics": [
+        "javascript",
+        "html",
+        "react",
+        "vite"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "HTML-CSS-PROJECTS",
+      "description": "HTML and CSS practice projects: an e-commerce storefront and a planet shop page, laid out with Flexbox.",
+      "source": "README + folder list (E-Commerce Website/, Planet Selling E-Commerce/ titled 'Planet Shop') + E-Commerce Website/style.css (display: flex)",
+      "topics": [
+        "html",
+        "css"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "IEEE-CS-ROUND-2",
+      "description": "C++ solutions to four IEEE-CS Round 2 coding problems, with a PDF of output screenshots.",
+      "source": "README + file list (ques0.cpp to ques3.cpp, OUTPUT SCREENSHOT.pdf)",
+      "topics": [
+        "cpp",
+        "dsa"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "INVESIM",
+      "description": "Investment simulator game that teaches teens financial literacy with virtual money across stocks, crypto, gold and real estate. Next.js, Zustand.",
+      "source": "README intro + §Tech Stack + lib/store.ts (asset types, game events, passive-income target)",
+      "topics": [
+        "financial-literacy",
+        "nextjs",
+        "typescript",
+        "tailwindcss",
+        "zustand"
+      ],
+      "homepage": "https://invesim-kohl.vercel.app"
+    },
+    {
+      "name": "LastMile",
+      "description": "Next.js frontend for a neighborhood bulk-order app where residents form communities, place grouped orders for discounts and track carbon savings.",
+      "source": "README intro + §Features + §User Types + package.json",
+      "topics": [
+        "nextjs",
+        "react",
+        "tailwindcss",
+        "chartjs",
+        "carbon-footprint",
+        "javascript"
+      ],
+      "homepage": "https://last-mile-one.vercel.app"
+    },
+    {
+      "name": "LastMile-backend",
+      "description": "Express and MongoDB API for a neighborhood bulk-order app: communities, products, cart, orders, carbon footprint stats and JWT auth.",
+      "source": "README intro + §Features + §API Endpoints + package.json",
+      "topics": [
+        "nodejs",
+        "express",
+        "mongodb",
+        "mongoose",
+        "jwt",
+        "carbon-footprint"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "LaymanDB",
+      "description": "Turns plain-English requirements into interactive ER diagrams, with SQL export in 4 dialects, Mermaid, PNG and Markdown docs. Next.js, ReactFlow.",
+      "source": "resume + README intro + §Key Features + §Tech Stack + package.json",
+      "topics": [
+        "nextjs",
+        "react",
+        "reactflow",
+        "mermaid",
+        "er-diagram",
+        "database-design"
+      ],
+      "homepage": "https://layman-db.vercel.app"
+    },
+    {
+      "name": "LaymanDB-backend",
+      "description": "Express API behind LaymanDB: OpenAI turns plain-English requirements into schemas, exported as SQL in 4 dialects, Mermaid ER diagrams and Markdown docs.",
+      "source": "resume + README §1 Project Overview + §2 Key Features + src/services/dialects/ + package.json",
+      "topics": [
+        "nodejs",
+        "express",
+        "openai",
+        "gemini-api",
+        "socket-io",
+        "er-diagram"
+      ],
+      "homepage": "https://layman-db.vercel.app"
+    },
+    {
+      "name": "LegalGPT-Frontend",
+      "description": "Next.js frontend for contract tools: upload a PDF for compliance checks or risky-clause detection, or generate a contract PDF through external APIs.",
+      "source": "src/app/contract-analyzer, src/app/riskdetection, src/app/contract-generation pages + src/app/api/proxy routes + package.json (README is create-next-app boilerplate)",
+      "topics": [
+        "nextjs",
+        "react",
+        "typescript",
+        "tailwindcss",
+        "legaltech",
+        "contract-analysis"
+      ],
+      "homepage": "https://legalgpt-seven.vercel.app"
+    },
+    {
+      "name": "MARC-PROCESSOR",
+      "description": "Flask web app that processes MARC records: parses uploaded .txt or .mrk files, fills in missing 852 fields and returns a .mrk file for download.",
+      "source": "resume + app.py + templates/index.html + requirements.txt (no README)",
+      "topics": [
+        "python",
+        "flask",
+        "marc",
+        "bibliographic-data"
+      ],
+      "homepage": "https://marc-processor.onrender.com"
+    },
+    {
+      "name": "Multi-Modal-Fake-News-Detection",
+      "description": "Next.js and FastAPI app that checks text, audio and video for misinformation using Hugging Face text models, Whisper transcription and weighted fusion.",
+      "source": "README intro + §Features + backend/app/ml/*.py + backend/requirements.txt + frontend/package.json",
+      "topics": [
+        "fake-news-detection",
+        "multimodal",
+        "fastapi",
+        "nextjs",
+        "pytorch",
+        "machine-learning"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "newspaper-management-backend",
+      "description": "Express and MongoDB API for tracking daily newspaper deliveries, with day-of-week rates, JWT role-based access and monthly Excel reports.",
+      "source": "repo name + server.js + models/Newspaper.js, Record.js, User.js + routes/records.js + package.json (no README)",
+      "topics": [
+        "nodejs",
+        "express",
+        "mongodb",
+        "mongoose",
+        "jwt"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "newspaper-management-frontend",
+      "description": "Next.js frontend for newspaper delivery tracking: set per-day rates, mark daily deliveries and download monthly Excel reports.",
+      "source": "repo name + app/components/SetupDashboard.js, DailyDashboard.js, HomePage.js + package.json (README is create-next-app boilerplate)",
+      "topics": [
+        "nextjs",
+        "react",
+        "tailwindcss",
+        "javascript"
+      ],
+      "homepage": "https://newspaper-management-frontend.vercel.app"
+    },
+    {
+      "name": "Nyaya-Sahayak",
+      "description": "Legal help chat for Indian users: GPT-3.5 answers with action plans and citations, backed by Pinecone search over Indian legal documents.",
+      "source": "README intro + §Features + §Tech Stack + backend/package.json + frontend/package.json",
+      "topics": [
+        "nextjs",
+        "express",
+        "mongodb",
+        "openai",
+        "pinecone",
+        "legaltech"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "PressLog",
+      "description": "Newspaper delivery tracking and billing for university libraries, with Clerk role-based auth and Excel reports. Next.js, Express, Supabase PostgreSQL.",
+      "source": "resume + README §Overview + §Features + backend/package.json + frontend/package.json",
+      "topics": [
+        "nextjs",
+        "express",
+        "supabase",
+        "postgresql",
+        "clerk",
+        "tailwindcss"
+      ],
+      "homepage": "https://press-log.vercel.app"
+    },
+    {
+      "name": "react-news-app",
+      "description": "React news search app that fetches articles by keyword and language from the NewsData.io API. Built with Vite, Tailwind CSS and React Router.",
+      "source": "src/hooks/useFetch.jsx + src/pages/ + package.json (README only for the general purpose)",
+      "topics": [
+        "react",
+        "vite",
+        "tailwindcss",
+        "react-router",
+        "news"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "releaseweaver-sample-app",
+      "description": "Reference app for testing ReleaseWeaver: Python FastAPI order, payment and notification services sending Protobuf events over Redpanda, with PostgreSQL.",
+      "source": "README + services/*/pyproject.toml + proto/events/order_created.proto + docker-compose.yml",
+      "topics": [
+        "python",
+        "fastapi",
+        "postgresql",
+        "protobuf",
+        "redpanda",
+        "microservices"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "RuralMed_FL",
+      "description": "Capstone project on communication-efficient federated learning for diagnostic imaging under intermittent rural connectivity. Currently at Phase 1 data prep.",
+      "source": "README + research/requirements.txt + research/src/ file list",
+      "topics": [
+        "federated-learning",
+        "medical-imaging",
+        "python",
+        "pytorch"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "Samadhan-Setu",
+      "description": "Campus maintenance request system: students file dorm repair requests with photos, admins set status and export PDF or Excel reports. React, Express, MongoDB.",
+      "source": "README §Overview + §Features + §Tech Stack + client/package.json + server/package.json",
+      "topics": [
+        "react",
+        "vite",
+        "tailwindcss",
+        "nodejs",
+        "express",
+        "mongodb"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "SHOPPING-CART",
+      "description": "React and Vite shopping cart starter that loads products from DummyJSON into a context. Product details and cart pages are still placeholders.",
+      "source": "repo name + src/context/index.jsx + src/App.jsx routes + src/pages/ + package.json (README is Vite boilerplate)",
+      "topics": [
+        "react",
+        "vite",
+        "tailwindcss",
+        "react-router"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "TG1-WEBPROGRAMMING",
+      "description": "Web programming lab exercises in HTML, CSS and JavaScript: calculators, currency and BMI tools, forms, a canvas drawing and solar system pages.",
+      "source": "repo name + folder and file names (Calculator, BMI CALCULATOR, Currency Conversion, House-Canvas, SOLAR SYSTEM, FORM CREATION) + GitHub languages (no README)",
+      "topics": [
+        "html",
+        "css",
+        "javascript"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "TO-DO-APP",
+      "description": "React todo viewer built with Material UI that lists todos from the DummyJSON API and shows each one's details in a dialog. Built with Vite.",
+      "source": "README intro + §Features + src/App.jsx + package.json",
+      "topics": [
+        "react",
+        "vite",
+        "material-ui",
+        "todo-app"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "URL-SHORTENER",
+      "description": "URL shortener with nanoid short IDs, redirects and click tracking. Built with Node.js, Express, MongoDB and EJS.",
+      "source": "README intro + controllers/url.js + controllers/redirect.js + models/url.js + package.json",
+      "topics": [
+        "nodejs",
+        "express",
+        "mongodb",
+        "ejs",
+        "url-shortener"
+      ],
+      "homepage": null
+    },
+    {
+      "name": "ViCare",
+      "description": "Campus healthcare platform for appointments, consultations, PDF prescriptions and medical certificates. Next.js, Express, TypeScript, Clerk, Supabase.",
+      "source": "README §Overview + §Features + §Tech Stack + backend/package.json + frontend/package.json",
+      "topics": [
+        "nextjs",
+        "express",
+        "typescript",
+        "supabase",
+        "postgresql",
+        "healthcare"
+      ],
+      "homepage": "https://vi-care.vercel.app"
+    },
+    {
+      "name": "Video_Reception_Analyzer",
+      "description": "Real-time YouTube comment sentiment analyzer: Twitter-RoBERTa fused with emoji and engagement features, R and Node.js backend, Next.js and Power BI UI.",
+      "source": "resume + README §1 Project Overview + python/model/mssf_model.py + backend/package.json + frontend/package.json",
+      "topics": [
+        "sentiment-analysis",
+        "youtube-api",
+        "nextjs",
+        "nodejs",
+        "r",
+        "pytorch"
+      ],
+      "homepage": null
+    }
+  ]
+}

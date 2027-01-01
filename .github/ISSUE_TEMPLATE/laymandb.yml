@@ -1,0 +1,19 @@
+name: Ask LaymanDB
+description: Describe an app in plain English and get an ER diagram back in about a minute.
+title: "Ask LaymanDB"
+labels: ["laymandb"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe an app in a sentence or two. A GitHub Action in this repo sends **only that text** to Google's Gemini API, turns the answer into a Mermaid ER diagram, replies here and closes the issue.
+
+        Please don't include personal data. It answers one request per person per day.
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe your app in plain English
+      description: 10 to 500 characters.
+      placeholder: A library where members borrow books and can reserve titles that are already on loan.
+    validations:
+      required: true

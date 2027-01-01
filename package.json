@@ -1,0 +1,20 @@
+{
+  "name": "aayush-sood101-profile",
+  "private": true,
+  "description": "Source for the github.com/Aayush-Sood101 profile README and its generated images.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.mjs\"",
+    "build:readme": "node scripts/build-readme.mjs",
+    "check:readme": "node scripts/build-readme.mjs --check",
+    "build:assets": "node scripts/build-assets.mjs",
+    "fetch:fhir-schema": "node scripts/fetch-fhir-schema.mjs"
+  },
+  "devDependencies": {
+    "ajv": "^8.21.0",
+    "fast-xml-parser": "^5.12.2"
+  }
+}

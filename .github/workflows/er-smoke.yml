@@ -1,0 +1,51 @@
+name: ER smoke test
+
+# Manual check that the Gemini key works and that the guestbook's diagrams are good enough.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "probe = find which Gemini API accepts the key; full = run the 10 fixed prompts"
+        type: choice
+        options: [probe, full]
+        default: probe
+      api_base:
+        description: "Gemini API base for the full run"
+        type: choice
+        options: [developer, vertex]
+        default: developer
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Run
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_BASE: ${{ inputs.api_base }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          if [ "$MODE" = "probe" ]; then
+            node scripts/er-smoke.mjs --probe --out er-report.json
+          else
+            node scripts/er-smoke.mjs --out er-report.json
+          fi
+
+      - name: Keep the report for review
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: er-report
+          path: er-report.json
+          if-no-files-found: ignore
+          retention-days: 7

@@ -1,0 +1,111 @@
+{
+  "resourceType": "Practitioner",
+  "id": "aayush-sood",
+  "active": true,
+  "name": [
+    {
+      "use": "official",
+      "family": "Sood",
+      "given": [
+        "Aayush"
+      ]
+    }
+  ],
+  "identifier": [
+    {
+      "system": "https://github.com",
+      "value": "Aayush-Sood101"
+    },
+    {
+      "system": "https://leetcode.com",
+      "value": "Aayush__Sood"
+    },
+    {
+      "system": "https://codeforces.com",
+      "value": "kingopro"
+    },
+    {
+      "system": "https://www.codechef.com",
+      "value": "aayush_sood"
+    }
+  ],
+  "telecom": [
+    {
+      "system": "email",
+      "value": "aayushsoodhp@gmail.com"
+    },
+    {
+      "system": "url",
+      "value": "https://aayushsood.framer.website/"
+    },
+    {
+      "system": "url",
+      "value": "https://www.linkedin.com/in/aayush-sood-493257267/"
+    }
+  ],
+  "address": [
+    {
+      "use": "home",
+      "city": "Palampur",
+      "state": "Himachal Pradesh",
+      "country": "IN"
+    }
+  ],
+  "qualification": [
+    {
+      "code": {
+        "text": "Technology Development Program intern"
+      },
+      "period": {
+        "start": "2026-06",
+        "end": "2026-08-07"
+      },
+      "issuer": {
+        "display": "Optum (UnitedHealth Group), Bangalore"
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "https://github.com/Aayush-Sood101/Aayush-Sood101/fhir/cgpa",
+          "valueDecimal": 9.72
+        }
+      ],
+      "code": {
+        "text": "B.Tech, Computer Science and Engineering (Data Science)"
+      },
+      "period": {
+        "start": "2023-08",
+        "end": "2027"
+      },
+      "issuer": {
+        "display": "Vellore Institute of Technology, Vellore"
+      }
+    },
+    {
+      "code": {
+        "text": "NTSE Stage 1 Scholar (National Talent Search Examination)"
+      }
+    }
+  ],
+  "communication": [
+    {
+      "coding": [
+        {
+          "system": "urn:ietf:bcp:47",
+          "code": "en",
+          "display": "English"
+        }
+      ]
+    },
+    {
+      "coding": [
+        {
+          "system": "urn:ietf:bcp:47",
+          "code": "hi",
+          "display": "Hindi"
+        }
+      ]
+    }
+  ]
+}

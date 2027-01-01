@@ -1,0 +1,82 @@
+{
+  "$comment": "Oldest first. `when` is null when the date isn't known; those entries are placed by order only. `branch` puts an entry on a side lane until the entry with the matching `merge`.",
+  "entries": [
+    {
+      "when": null,
+      "refs": [
+        "origin/palampur"
+      ],
+      "message": "init: NTSE Stage 1 Scholar"
+    },
+    {
+      "when": "Aug 2023",
+      "message": "feat(vit): start B.Tech CSE (Data Science)"
+    },
+    {
+      "when": "Sep 2023",
+      "message": "win: 1st rank, Coding Odyssey debugging contest"
+    },
+    {
+      "when": "2023–24",
+      "message": "perf: top 5 in branch, Certificate of Merit"
+    },
+    {
+      "when": "2024–25",
+      "message": "perf: top 5 in branch again, Certificate of Merit"
+    },
+    {
+      "when": "Feb 2025",
+      "message": "win: global rank 1004, CodeChef Starters 174"
+    },
+    {
+      "when": "May 2025",
+      "message": "feat: MARC Records Processor (Python, Flask)"
+    },
+    {
+      "when": "2025",
+      "message": "feat: PressLog, delivery tracking and billing"
+    },
+    {
+      "when": "Sep 2025",
+      "message": "feat: LaymanDB, plain English to ER diagrams"
+    },
+    {
+      "when": "2025–27",
+      "message": "chore: Programme Rep for 300+ students"
+    },
+    {
+      "when": "Feb 2026",
+      "message": "feat: BeforeYouSign, whitepaper vs. contract"
+    },
+    {
+      "when": "Apr 2026",
+      "message": "feat: Tube-Senti, live YouTube sentiment"
+    },
+    {
+      "when": "2025–26",
+      "message": "perf: topped branch of 300+, Certificate of Merit"
+    },
+    {
+      "when": null,
+      "message": "win: top 12 of 2000+, picked for UBS hackathon"
+    },
+    {
+      "when": "Jun 2026",
+      "branch": "optum",
+      "message": "feat(optum): join Technology Development Program"
+    },
+    {
+      "when": null,
+      "branch": "optum",
+      "message": "review: 5/5, \"Exceeds Expectations\""
+    },
+    {
+      "when": "Aug 2026",
+      "merge": "optum",
+      "refs": [
+        "HEAD -> main"
+      ],
+      "message": "merge: optum, internship complete"
+    }
+  ]
+}

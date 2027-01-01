@@ -1,0 +1,14 @@
+# Sites that block automated link checkers (HTTP 999 / 403) even though the links work in a browser.
+^https://(www\.)?linkedin\.com/
+^https://leetcode\.com/
+^https://codeforces\.com/
+# Google Drive certificate links answer checkers with interstitials or rate limits.
+^https://drive\.google\.com/
+# Free Render instances sleep and answer 429/503 while waking up.
+^https://[a-z0-9-]+\.onrender\.com/
+# Images on the output branch are published by profile-assets.yml, which checks them itself.
+^https://raw\.githubusercontent\.com/Aayush-Sood101/Aayush-Sood101/output/
+# Badge and icon services are checked visually, and rate-limit bursts of requests.
+^https://img\.shields\.io/
+^https://skillicons\.dev/
+^mailto:
