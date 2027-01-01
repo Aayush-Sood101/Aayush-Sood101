@@ -199,6 +199,16 @@ $ git log --graph --oneline aayush
 ```
 <!-- FHIR:END -->
 
+## Ask LaymanDB
+
+Describe any app in a sentence and a GitHub Action in this repo replies with an ER diagram, usually within a minute. It's a small version of [LaymanDB](https://layman-db.vercel.app/): Gemini drafts the schema, then [my code](scripts/lib/er.mjs) checks it and rebuilds the diagram before posting. One request per person per day.
+
+<a href="https://github.com/Aayush-Sood101/Aayush-Sood101/issues/new?template=laymandb.yml"><img alt="Ask LaymanDB: describe an app" src="https://img.shields.io/badge/Ask_LaymanDB-describe_an_app-2ea44f?style=for-the-badge"></a>
+
+<!-- GUESTBOOK:START -->
+<sub>No diagrams showcased yet. Be the first.</sub>
+<!-- GUESTBOOK:END -->
+
 ---
 
-<sub>This page is built by code in this repo. GitHub Actions redraws the banner and scoreboard every day from live data, and CI regenerates the career log and FHIR block from <code>profile/*.json</code> and checks them on every push.</sub>
+<sub>This page is built by code in this repo. GitHub Actions redraws the banner and scoreboard every day from live data, CI regenerates the career log and FHIR block from <code>profile/*.json</code> and checks them on every push, and the guestbook runs on issues.</sub>

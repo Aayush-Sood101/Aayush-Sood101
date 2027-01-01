@@ -68,6 +68,9 @@ test('identifiers are reduced to letters, digits and underscores', () => {
   assert.equal(cleanIdentifier('Café'), 'Cafe');
   assert.equal(cleanIdentifier('end', { entity: true }), 'end_t');
   assert.equal(cleanIdentifier('title'), 'title', 'column names may use Mermaid keywords');
+  assert.equal(cleanIdentifier('subgraph', { entity: true }), 'subgraph_t');
+  assert.equal(cleanIdentifier('PK'), 'PK_col', 'PK/FK/UK cannot be column names');
+  assert.equal(cleanIdentifier('pk', { entity: true }), 'pk', 'but they are fine as entity names');
   assert.equal(cleanIdentifier('!!!'), '');
   assert.ok(cleanIdentifier('x'.repeat(200)).length <= LIMITS.name);
 });

@@ -77,10 +77,12 @@ export const SYSTEM_PROMPT = [
   'If the description is not about an app or data, return a small schema for a guestbook app.',
 ].join(' ');
 
-const RESERVED = new Set(['erdiagram', 'style', 'classdef', 'class', 'direction', 'title', 'accdescr', 'acctitle', 'end']);
+// Words Mermaid's erDiagram parser rejects (checked against Mermaid 11).
+const RESERVED_ENTITY = new Set(['erdiagram', 'style', 'classdef', 'class', 'end', 'subgraph', 'direction', 'title', 'accdescr', 'acctitle']);
+const RESERVED_ATTRIBUTE = new Set(['pk', 'fk', 'uk']);
 
-// Letters, digits and underscores only; starts with a letter; length-capped. Entity names also
-// avoid Mermaid keywords, which only matter at the start of a line.
+// Letters, digits and underscores only; starts with a letter; length-capped; never a word the
+// Mermaid parser reserves for entities or attributes.
 export function cleanIdentifier(value, { entity = false, max = LIMITS.name } = {}) {
   let id = String(value ?? '')
     .normalize('NFKD')
@@ -91,7 +93,8 @@ export function cleanIdentifier(value, { entity = false, max = LIMITS.name } = {
     .replace(/_+$/, '');
   if (!id) return '';
   if (!/^[A-Za-z]/.test(id)) id = `E_${id}`.slice(0, max);
-  if (entity && RESERVED.has(id.toLowerCase())) id = `${id}_t`;
+  if (entity && RESERVED_ENTITY.has(id.toLowerCase())) id = `${id}_t`;
+  if (!entity && RESERVED_ATTRIBUTE.has(id.toLowerCase())) id = `${id}_col`;
   return id;
 }
 
